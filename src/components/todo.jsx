@@ -43,12 +43,12 @@ const ToDo = () => {
     }
     return (
         <div className='todoList'>
-            <div style={{marginLeft:"10%"}}>
+            <div>
                 <h1>To-Do App</h1>
                 <input type="text" placeholder='Add a Todo' value={todoText} onChange={(e) => setTodoText(e.target.value)} />
                 <button onClick={handleAddTodo}>Add ToDo</button>
             </div>
-            <div style={{ display: "flex", justifyContent: "space-evenly" }}>
+            <div>
                 <div>
                     <h4>Active Todos</h4>
                     <ul>
